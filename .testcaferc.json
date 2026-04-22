@@ -1,0 +1,4 @@
+{
+    "browsers": ["chrome --use-fake-ui-for-media-stream --use-fake-device-for-media-stream"],
+    "src": "grabdocs-login.test.js"
+}
